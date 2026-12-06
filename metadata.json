@@ -1,0 +1,6 @@
+{
+  "name": "Lend My Hand Digital",
+  "description": "Customer Support and Administrative Virtual Assistant portfolio for Lend My Hand Digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

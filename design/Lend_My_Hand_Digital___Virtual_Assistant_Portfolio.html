@@ -1,0 +1,808 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Lend My Hand Digital | Customer Support &amp; Administrative Virtual Assistant</title>
+<!-- Google Fonts: Outfit, Montserrat, Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@500;600;700&amp;family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Theme Configuration -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-container": "#ffe8d7",
+            "secondary": "#006399",
+            "primary-fixed": "#cce5ff",
+            "inverse-surface": "#2f3131",
+            "surface-container-highest": "#e2e2e2",
+            "on-surface-variant": "#404850",
+            "inverse-on-surface": "#f1f1f1",
+            "on-secondary-fixed-variant": "#004b74",
+            "on-secondary-container": "#003f63",
+            "surface-container-high": "#e8e8e8",
+            "primary-container": "#0470a9",
+            "surface-bright": "#f9f9f9",
+            "on-primary-container": "#deedff",
+            "on-tertiary": "#ffffff",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed-variant": "#6b3b00",
+            "outline": "#707881",
+            "tertiary-container": "#9e5a02",
+            "surface-dim": "#dadada",
+            "background": "#f9f9f9",
+            "error-container": "#ffdad6",
+            "surface-variant": "#e2e2e2",
+            "surface-container-low": "#f4f3f3",
+            "secondary-container": "#33adff",
+            "tertiary": "#7c4500",
+            "surface-container-lowest": "#ffffff",
+            "primary": "#005785",
+            "inverse-primary": "#92ccff",
+            "outline-variant": "#c0c7d1",
+            "primary-fixed-dim": "#92ccff",
+            "on-tertiary-fixed": "#2d1600",
+            "tertiary-fixed": "#ffdcc0",
+            "surface": "#f9f9f9",
+            "tertiary-fixed-dim": "#ffb875",
+            "error": "#ba1a1a",
+            "on-background": "#1a1c1c",
+            "secondary-fixed": "#cde5ff",
+            "on-error-container": "#93000a",
+            "on-primary-fixed-variant": "#004b73",
+            "on-secondary": "#ffffff",
+            "surface-tint": "#006397",
+            "on-secondary-fixed": "#001d32",
+            "on-surface": "#1a1c1c",
+            "on-error": "#ffffff",
+            "on-primary-fixed": "#001d31",
+            "surface-container": "#eeeeee",
+            "secondary-fixed-dim": "#94ccff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "space-lg": "2rem",
+            "space-xl": "4rem",
+            "space-xs": "0.25rem",
+            "margin": "2rem",
+            "space-sm": "0.5rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Montserrat"],
+            "headline-md": ["Outfit"],
+            "body-lg": ["Inter"],
+            "label-lg": ["Montserrat"],
+            "headline-lg": ["Outfit"],
+            "display-lg": ["Outfit"],
+            "display-lg-mobile": ["Outfit"],
+            "headline-lg-mobile": ["Outfit"],
+            "body-md": ["Inter"],
+            "title-md": ["Montserrat"],
+            "body-sm": ["Inter"],
+            "headline-sm": ["Montserrat"]
+          },
+          "fontSize": {
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "body-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+    .ambient-shadow {
+      box-shadow: 0 12px 32px -4px rgba(0, 29, 49, 0.06), 0 4px 12px -2px rgba(0, 29, 49, 0.03);
+    }
+    .dark .ambient-shadow {
+      box-shadow: none;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface dark:bg-inverse-surface dark:text-inverse-on-surface font-body-md text-body-md antialiased transition-colors duration-200">
+<!-- 1. HEADER AND NAVIGATION -->
+<header class="sticky top-0 w-full z-50 bg-surface dark:bg-inverse-surface shadow-sm dark:shadow-none transition-colors duration-200">
+<div class="max-w-[1200px] mx-auto px-4 md:px-8 flex justify-between items-center py-4">
+<!-- Brand Logo -->
+<a class="flex items-center gap-3 group focus:outline-none" href="#home">
+<img alt="Lend My Hand Digital logo" class="h-9 w-9 rounded-full object-cover shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDh5A0JJ7Pov1XcD3-nicp1OXMEhf69JOXTNYWoxj0y8PEK71q0m801aGgokXrGANIW06BkoP4ZFvX5Hje4x-EVTsLFtDKNDuE4XpWtiHf7XQhM7s08b1K07RSf4hIn7xiekIH7kdsa24CF4zRUtMlNCAlt5Op0bApprcGwHb7Fab2DpbpSYrr6ACQ6c2N0aTAOVksZ2rGh5YXIKzEFLDuU2uOQJe1h0_0LQuF738Xlb6X-YJzQDPYUA">
+<span class="font-headline-sm text-headline-sm text-primary dark:text-inverse-primary tracking-tight">Lend My Hand Digital</span>
+</a>
+<!-- Desktop Navigation Links -->
+<nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6">
+<a class="nav-link text-primary dark:text-inverse-primary border-b-2 border-primary dark:border-inverse-primary pb-1 font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" data-nav="home" href="#home">Home</a>
+<a class="nav-link text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" data-nav="about" href="#about">About</a>
+<a class="nav-link text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" data-nav="services" href="#services">Services</a>
+<a class="nav-link text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" data-nav="experience" href="#experience">Experience</a>
+<a class="nav-link text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" data-nav="tools" href="#tools">Tools</a>
+<a class="nav-link text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" data-nav="contact" href="#contact">Contact</a>
+</nav>
+<!-- Trailing Actions -->
+<div class="flex items-center gap-3">
+<!-- Single Round Theme Toggle Button (Light / Dark / System) -->
+<button aria-label="Theme mode: System. Click to switch to Light mode." class="w-10 h-10 rounded-full flex items-center justify-center bg-surface-container dark:bg-on-surface text-on-surface-variant dark:text-inverse-on-surface hover:text-primary dark:hover:text-inverse-primary transition-all duration-200 active:scale-95 focus:outline-none focus:ring-2 focus:ring-secondary-container" id="theme-toggle" title="Theme: System" type="button">
+<span class="material-symbols-outlined text-[20px]" id="theme-icon">desktop_windows</span>
+</button>
+<!-- Primary CTA (Desktop) -->
+<a class="hidden md:inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-all duration-200 active:scale-95" href="#contact">
+          Let's Connect
+        </a>
+<!-- Mobile Hamburger Button -->
+<button aria-expanded="false" aria-label="Toggle navigation menu" class="md:hidden w-10 h-10 rounded-lg flex items-center justify-center bg-surface-container dark:bg-on-surface text-on-surface dark:text-inverse-on-surface transition-all duration-200 active:scale-95" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined" id="mobile-menu-icon">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Navigation Drawer -->
+<div class="hidden md:hidden bg-surface-container-lowest dark:bg-inverse-surface px-4 pb-6 pt-2 shadow-sm dark:shadow-none" id="mobile-menu">
+<nav aria-label="Mobile Navigation" class="flex flex-col gap-3">
+<a class="mobile-nav-link py-2 px-3 rounded-lg font-label-lg text-label-lg text-primary dark:text-inverse-primary bg-surface-container dark:bg-on-surface" href="#home">Home</a>
+<a class="mobile-nav-link py-2 px-3 rounded-lg font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-on-surface" href="#about">About</a>
+<a class="mobile-nav-link py-2 px-3 rounded-lg font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-on-surface" href="#services">Services</a>
+<a class="mobile-nav-link py-2 px-3 rounded-lg font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-on-surface" href="#experience">Experience</a>
+<a class="mobile-nav-link py-2 px-3 rounded-lg font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-on-surface" href="#tools">Tools</a>
+<a class="mobile-nav-link py-2 px-3 rounded-lg font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-on-surface" href="#contact">Contact</a>
+<a class="mobile-nav-link mt-2 py-3 px-4 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg text-center" href="#contact">Let's Connect</a>
+</nav>
+</div>
+</header>
+<main>
+<!-- 2. HERO SECTION (#home) -->
+<section class="bg-surface dark:bg-inverse-surface py-16 md:py-24" id="home">
+<div class="max-w-[1200px] mx-auto px-4 md:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Left Column -->
+<div class="lg:col-span-7 flex flex-col items-start gap-6">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-surface-container dark:bg-on-surface text-primary dark:text-inverse-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>Customer Support and Administrative Virtual Assistant</span>
+</div>
+<div class="space-y-3">
+<p class="font-title-md text-title-md text-primary-container dark:text-inverse-primary">Lend My Hand Digital</p>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface dark:text-inverse-on-surface">
+              Your Business Deserves a Reliable Helping Hand.
+            </h1>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant dark:text-surface-variant max-w-xl">
+            Reliable customer support and administrative assistance to help business owners stay focused on what matters most.
+          </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-2 w-full sm:w-auto">
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-all duration-200 active:scale-95" href="#contact">
+<span>Let's Work Together</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg border border-primary-container dark:border-inverse-primary text-primary-container dark:text-inverse-primary font-label-lg text-label-lg hover:bg-primary-fixed/30 dark:hover:bg-on-surface transition-all duration-200 active:scale-95" href="#services">
+<span>Explore My Services</span>
+</a>
+</div>
+</div>
+<!-- Right Column: Prominent Logo Visual -->
+<div class="lg:col-span-5 flex justify-center lg:justify-end">
+<div class="relative w-full max-w-[380px] aspect-square rounded-xl bg-surface-container-lowest dark:bg-on-surface p-8 flex flex-col items-center justify-center ambient-shadow border border-outline-variant/30 dark:border-outline/20">
+<div class="w-40 h-40 md:w-48 md:h-48 rounded-xl bg-surface-container-low dark:bg-inverse-surface p-4 flex items-center justify-center mb-6">
+<img alt="Lend My Hand Digital logo" class="w-32 h-32 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDh5A0JJ7Pov1XcD3-nicp1OXMEhf69JOXTNYWoxj0y8PEK71q0m801aGgokXrGANIW06BkoP4ZFvX5Hje4x-EVTsLFtDKNDuE4XpWtiHf7XQhM7s08b1K07RSf4hIn7xiekIH7kdsa24CF4zRUtMlNCAlt5Op0bApprcGwHb7Fab2DpbpSYrr6ACQ6c2N0aTAOVksZ2rGh5YXIKzEFLDuU2uOQJe1h0_0LQuF738Xlb6X-YJzQDPYUA">
+</div>
+<p class="font-headline-sm text-headline-sm text-primary dark:text-inverse-primary text-center">Lend My Hand Digital</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant text-center mt-1">Here, we are "Client First".</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. ABOUT SECTION (#about) -->
+<section class="bg-surface-container dark:bg-on-surface py-16 md:py-24" id="about">
+<div class="max-w-[1200px] mx-auto px-4 md:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+<!-- Positioning & Heading -->
+<div class="lg:col-span-5 space-y-4">
+<span class="inline-block px-3 py-1 rounded-full bg-surface-container-lowest dark:bg-inverse-surface text-primary-container dark:text-inverse-primary font-label-sm text-label-sm">Who I Am</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface dark:text-inverse-on-surface">
+              About Me
+            </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant dark:text-surface-variant">
+              I help business owners and brands manage customer support and administrative tasks, allowing them to focus on the operational side of their businesses and achieve better work-life balance.
+            </p>
+</div>
+<!-- Bento Grid: Values, Mission, Vision -->
+<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-4">
+<!-- 3 Brand Values -->
+<div class="bg-surface-container-lowest dark:bg-inverse-surface p-6 rounded-xl ambient-shadow border border-outline-variant/20 dark:border-outline/20 flex flex-col gap-3">
+<span class="material-symbols-outlined text-primary-container dark:text-inverse-primary text-[28px]">handshake</span>
+<h3 class="font-title-md text-title-md text-on-surface dark:text-inverse-on-surface">Client Focused</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant">Prioritizing your brand voice, customers, and operational goals.</p>
+</div>
+<div class="bg-surface-container-lowest dark:bg-inverse-surface p-6 rounded-xl ambient-shadow border border-outline-variant/20 dark:border-outline/20 flex flex-col gap-3">
+<span class="material-symbols-outlined text-primary-container dark:text-inverse-primary text-[28px]">verified_user</span>
+<h3 class="font-title-md text-title-md text-on-surface dark:text-inverse-on-surface">Reliable</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant">Consistent, dependable follow-through on every task and inquiry.</p>
+</div>
+<div class="bg-surface-container-lowest dark:bg-inverse-surface p-6 rounded-xl ambient-shadow border border-outline-variant/20 dark:border-outline/20 flex flex-col gap-3">
+<span class="material-symbols-outlined text-primary-container dark:text-inverse-primary text-[28px]">volunteer_activism</span>
+<h3 class="font-title-md text-title-md text-on-surface dark:text-inverse-on-surface">Supportive</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant">A calm, proactive partner helping lighten your daily workload.</p>
+</div>
+<!-- Mission & Vision -->
+<div class="sm:col-span-3 grid grid-cols-1 md:grid-cols-2 gap-4 mt-2">
+<div class="bg-surface-container-lowest dark:bg-inverse-surface p-6 rounded-xl ambient-shadow border border-outline-variant/20 dark:border-outline/20">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary-container dark:text-inverse-primary text-[20px]">flag</span>
+<span class="font-label-sm text-label-sm text-primary-container dark:text-inverse-primary">Our Mission</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface">
+                  Maximizing the potential of your business.
+                </p>
+</div>
+<div class="bg-surface-container-lowest dark:bg-inverse-surface p-6 rounded-xl ambient-shadow border border-outline-variant/20 dark:border-outline/20">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary-container dark:text-inverse-primary text-[20px]">visibility</span>
+<span class="font-label-sm text-label-sm text-primary-container dark:text-inverse-primary">Our Vision</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface">
+                  To render superb quality digital assistance for your business.
+                </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. SERVICES SECTION (#services) -->
+<section class="bg-surface dark:bg-inverse-surface py-16 md:py-24" id="services">
+<div class="max-w-[1200px] mx-auto px-4 md:px-8">
+<div class="max-w-2xl mb-12 space-y-3">
+<span class="inline-block px-3 py-1 rounded-full bg-surface-container dark:bg-on-surface text-primary-container dark:text-inverse-primary font-label-sm text-label-sm">Services</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface dark:text-inverse-on-surface">
+            How I Can Support Your Business
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Service A -->
+<div class="bg-surface-container-lowest dark:bg-on-surface p-8 rounded-xl ambient-shadow border border-outline-variant/20 dark:border-outline/20 hover:border-secondary-container/50 transition-all duration-200 flex flex-col gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container dark:bg-inverse-surface flex items-center justify-center text-primary-container dark:text-inverse-primary">
+<span class="material-symbols-outlined text-[28px]">support_agent</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface">Customer Support</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">
+              Help businesses handle customer inquiries and provide dependable customer assistance.
+            </p>
+</div>
+<!-- Service B -->
+<div class="bg-surface-container-lowest dark:bg-on-surface p-8 rounded-xl ambient-shadow border border-outline-variant/20 dark:border-outline/20 hover:border-secondary-container/50 transition-all duration-200 flex flex-col gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container dark:bg-inverse-surface flex items-center justify-center text-primary-container dark:text-inverse-primary">
+<span class="material-symbols-outlined text-[28px]">assignment_turned_in</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface">Administrative Assistance</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">
+              Support day-to-day administrative tasks, organization, and business operations.
+            </p>
+</div>
+<!-- Service C -->
+<div class="bg-surface-container-lowest dark:bg-on-surface p-8 rounded-xl ambient-shadow border border-outline-variant/20 dark:border-outline/20 hover:border-secondary-container/50 transition-all duration-200 flex flex-col gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container dark:bg-inverse-surface flex items-center justify-center text-primary-container dark:text-inverse-primary">
+<span class="material-symbols-outlined text-[28px]">dataset</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface">Data Entry</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">
+              Assist with accurate data input, updating, and organizing information.
+            </p>
+</div>
+<!-- Service D -->
+<div class="bg-surface-container-lowest dark:bg-on-surface p-8 rounded-xl ambient-shadow border border-outline-variant/20 dark:border-outline/20 hover:border-secondary-container/50 transition-all duration-200 flex flex-col gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container dark:bg-inverse-surface flex items-center justify-center text-primary-container dark:text-inverse-primary">
+<span class="material-symbols-outlined text-[28px]">travel_explore</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface">Online Research</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">
+              Help gather, organize, and summarize relevant information for business tasks.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. EXPERIENCE AND EDUCATION TIMELINE (#experience) -->
+<section class="bg-surface-container dark:bg-on-surface py-16 md:py-24" id="experience">
+<div class="max-w-[1200px] mx-auto px-4 md:px-8">
+<div class="max-w-2xl mb-12 space-y-3">
+<span class="inline-block px-3 py-1 rounded-full bg-surface-container-lowest dark:bg-inverse-surface text-primary-container dark:text-inverse-primary font-label-sm text-label-sm">Background</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface dark:text-inverse-on-surface">
+            Experience and Learning Journey
+          </h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+<!-- Vertical Timeline -->
+<div class="lg:col-span-6 space-y-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface mb-4">Education</h3>
+<div class="relative pl-8 border-l-2 border-primary-container/30 dark:border-inverse-primary/30 space-y-8">
+<!-- Timeline Item 1 -->
+
+<!-- Timeline Item 2 -->
+<div class="relative">
+<span class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-secondary-container dark:bg-inverse-primary ring-4 ring-surface-container dark:ring-on-surface"></span>
+<div class="bg-surface-container-lowest dark:bg-inverse-surface p-6 rounded-xl ambient-shadow border border-outline-variant/20 dark:border-outline/20">
+<span class="inline-block px-3 py-1 rounded-full bg-surface-container dark:bg-on-surface text-primary-container dark:text-inverse-primary font-label-sm text-label-sm mb-2">
+                    2013 to 2017
+                  </span>
+<h4 class="font-title-md text-title-md text-on-surface dark:text-inverse-on-surface">Bachelor of Science in Customs Administration</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant mt-1">Education</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Certifications and Learning Subsection -->
+<div class="lg:col-span-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface mb-4">Certifications and Learning</h3>
+<div class="bg-surface-container-lowest dark:bg-inverse-surface p-6 md:p-8 rounded-xl ambient-shadow border border-outline-variant/20 dark:border-outline/20">
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary-container dark:text-inverse-primary text-[20px] mt-0.5 shrink-0">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface">Gorgias Certified Agent</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary-container dark:text-inverse-primary text-[20px] mt-0.5 shrink-0">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface">Google Technical Support Fundamentals</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary-container dark:text-inverse-primary text-[20px] mt-0.5 shrink-0">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface">Customer Service Foundations</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary-container dark:text-inverse-primary text-[20px] mt-0.5 shrink-0">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface">Digital Marketing Foundations</span>
+</li>
+
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary-container dark:text-inverse-primary text-[20px] mt-0.5 shrink-0">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface">Prepare for the CompTIA A+ Core 1 (220-1001) Certification Exam</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. TOOLCHAIN SECTION (#tools) -->
+<section class="bg-surface dark:bg-inverse-surface py-16 md:py-24" id="tools">
+<div class="max-w-[1200px] mx-auto px-4 md:px-8">
+<div class="max-w-2xl mb-12 space-y-3">
+<span class="inline-block px-3 py-1 rounded-full bg-surface-container dark:bg-on-surface text-primary-container dark:text-inverse-primary font-label-sm text-label-sm">Capabilities</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface dark:text-inverse-on-surface">
+            Tools and Learning
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Gorgias -->
+<div class="bg-surface-container-lowest dark:bg-on-surface p-8 rounded-xl ambient-shadow border border-outline-variant/20 dark:border-outline/20 flex flex-col justify-between gap-6">
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-primary-container dark:text-inverse-primary text-[32px]">forum</span>
+<span class="px-3 py-1 rounded-full bg-surface-container dark:bg-inverse-surface text-primary-container dark:text-inverse-primary font-label-sm text-label-sm">
+                  Certification
+                </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface">Gorgias</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">
+                Gorgias Certified Agent credential
+              </p>
+</div>
+</div>
+<!-- Coda -->
+
+<!-- Google Technical Support Fundamentals -->
+<div class="bg-surface-container-lowest dark:bg-on-surface p-8 rounded-xl ambient-shadow border border-outline-variant/20 dark:border-outline/20 flex flex-col justify-between gap-6">
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-primary-container dark:text-inverse-primary text-[32px]">school</span>
+<span class="px-3 py-1 rounded-full bg-surface-container dark:bg-inverse-surface text-primary-container dark:text-inverse-primary font-label-sm text-label-sm">
+                  Training
+                </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface">Google Technical Support Fundamentals</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">
+                Learning credential
+              </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. SIMPLE CLIENT-FIT QUIZ -->
+<section class="bg-surface-container dark:bg-on-surface py-16 md:py-24" id="quiz">
+<div class="max-w-[1200px] mx-auto px-4 md:px-8">
+<div class="max-w-3xl mx-auto">
+<div class="text-center mb-10 space-y-3">
+<span class="inline-block px-3 py-1 rounded-full bg-surface-container-lowest dark:bg-inverse-surface text-primary-container dark:text-inverse-primary font-label-sm text-label-sm">Interactive Assessment</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface dark:text-inverse-on-surface">
+              Let's Find the Right Support for Your Business
+            </h2>
+</div>
+<div class="bg-surface-container-lowest dark:bg-inverse-surface p-6 md:p-10 rounded-xl ambient-shadow border border-outline-variant/20 dark:border-outline/20">
+<!-- Progress Indicator -->
+<div class="mb-8" id="quiz-progress-container">
+<div class="flex justify-between items-center mb-2">
+<span class="font-label-sm text-label-sm text-primary-container dark:text-inverse-primary" id="quiz-step-label">Question 1 of 3</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant" id="quiz-percent-label">33%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container dark:bg-on-surface overflow-hidden">
+<div class="h-full bg-primary-container dark:bg-inverse-primary transition-all duration-300" id="quiz-progress-bar" style="width: 33%;"></div>
+</div>
+</div>
+<!-- Quiz Question Container -->
+<div id="quiz-question-view">
+<h3 class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface mb-6" id="quiz-question-text">What type of support do you need most?</h3>
+<div class="space-y-3" id="quiz-options"><label class="flex items-center gap-3 p-4 rounded-lg border cursor-pointer transition-all duration-200 border-outline-variant/50 dark:border-outline/30 hover:border-secondary-container"><input type="radio" name="quiz-q-0" value="Customer Support" class="text-primary-container focus:ring-secondary-container"><span class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface">Customer Support</span></label><label class="flex items-center gap-3 p-4 rounded-lg border cursor-pointer transition-all duration-200 border-outline-variant/50 dark:border-outline/30 hover:border-secondary-container"><input type="radio" name="quiz-q-0" value="Administrative Assistance" class="text-primary-container focus:ring-secondary-container"><span class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface">Administrative Assistance</span></label><label class="flex items-center gap-3 p-4 rounded-lg border cursor-pointer transition-all duration-200 border-outline-variant/50 dark:border-outline/30 hover:border-secondary-container"><input type="radio" name="quiz-q-0" value="Data Entry" class="text-primary-container focus:ring-secondary-container"><span class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface">Data Entry</span></label><label class="flex items-center gap-3 p-4 rounded-lg border cursor-pointer transition-all duration-200 border-outline-variant/50 dark:border-outline/30 hover:border-secondary-container"><input type="radio" name="quiz-q-0" value="Online Research" class="text-primary-container focus:ring-secondary-container"><span class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface">Online Research</span></label><label class="flex items-center gap-3 p-4 rounded-lg border cursor-pointer transition-all duration-200 border-outline-variant/50 dark:border-outline/30 hover:border-secondary-container"><input type="radio" name="quiz-q-0" value="A combination of services" class="text-primary-container focus:ring-secondary-container"><span class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface">A combination of services</span></label></div>
+<p class="hidden text-error font-body-sm text-body-sm mt-4" id="quiz-error">Please select an option to continue.</p>
+<div class="flex justify-between items-center mt-8 pt-6 border-t border-outline-variant/30 dark:border-outline/20">
+<button class="hidden px-5 py-2.5 rounded-lg border border-outline-variant dark:border-outline text-on-surface dark:text-inverse-on-surface font-label-lg text-label-lg hover:bg-surface-container dark:hover:bg-on-surface transition-all duration-200" id="quiz-back-btn" type="button">
+                  Back
+                </button>
+<button class="ml-auto px-6 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-all duration-200 active:scale-95" id="quiz-next-btn" type="button">Next</button>
+</div>
+</div>
+<!-- Quiz Result Container -->
+<div class="hidden space-y-6" id="quiz-result-view">
+<div class="flex items-center gap-3 text-primary-container dark:text-inverse-primary">
+<span class="material-symbols-outlined text-[32px]">task_alt</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface">Recommended Support Plan</h3>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant dark:text-surface-variant" id="quiz-result-summary"></p>
+<div class="p-4 rounded-lg bg-surface-container dark:bg-on-surface space-y-2 font-body-sm text-body-sm text-on-surface dark:text-inverse-on-surface" id="quiz-result-details"></div>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-all duration-200 active:scale-95" href="#contact">
+<span>Discuss Your Support Needs</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<button class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg border border-outline-variant dark:border-outline text-on-surface dark:text-inverse-on-surface font-label-lg text-label-lg hover:bg-surface-container dark:hover:bg-on-surface transition-all duration-200" id="quiz-restart-btn" type="button">
+                  Restart
+                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. CONTACT PANEL (#contact) -->
+<section class="bg-surface dark:bg-inverse-surface py-16 md:py-24" id="contact">
+<div class="max-w-[1200px] mx-auto px-4 md:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Left: Contact Info & Verified Links -->
+<div class="lg:col-span-5 space-y-6">
+<span class="inline-block px-3 py-1 rounded-full bg-surface-container dark:bg-on-surface text-primary-container dark:text-inverse-primary font-label-sm text-label-sm">Get in Touch</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface dark:text-inverse-on-surface">
+              Let's Work Together
+            </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant dark:text-surface-variant">
+              Have tasks that need a reliable helping hand? Let's discuss how Lend My Hand Digital can support your business.
+            </p>
+<div class="space-y-4 pt-2">
+<a class="flex items-center gap-3 p-4 rounded-xl bg-surface-container-lowest dark:bg-on-surface ambient-shadow border border-outline-variant/20 dark:border-outline/20 hover:border-secondary-container/50 transition-all duration-200" href="mailto:lendmyhand.va@gmail.com">
+<span class="material-symbols-outlined text-primary-container dark:text-inverse-primary">mail</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant">Email</p>
+<p class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface">lendmyhand.va@gmail.com</p>
+</div>
+</a>
+<a class="flex items-center gap-3 p-4 rounded-xl bg-surface-container-lowest dark:bg-on-surface ambient-shadow border border-outline-variant/20 dark:border-outline/20 hover:border-secondary-container/50 transition-all duration-200" href="https://lendmyhandfrlnc.wordpress.com/" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-primary-container dark:text-inverse-primary">language</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant">Website</p>
+<p class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface">lendmyhandfrlnc.wordpress.com</p>
+</div>
+</a>
+<div class="grid grid-cols-2 gap-4">
+<a class="flex items-center gap-3 p-4 rounded-xl bg-surface-container-lowest dark:bg-on-surface ambient-shadow border border-outline-variant/20 dark:border-outline/20 hover:border-secondary-container/50 transition-all duration-200" href="https://www.facebook.com/lendmyhandfreelancingservices" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-primary-container dark:text-inverse-primary">public</span>
+<span class="font-label-lg text-label-lg text-on-surface dark:text-inverse-on-surface">Facebook</span>
+</a>
+<a class="flex items-center gap-3 p-4 rounded-xl bg-surface-container-lowest dark:bg-on-surface ambient-shadow border border-outline-variant/20 dark:border-outline/20 hover:border-secondary-container/50 transition-all duration-200" href="https://www.instagram.com/lmh.digital/" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-primary-container dark:text-inverse-primary">photo_camera</span>
+<span class="font-label-lg text-label-lg text-on-surface dark:text-inverse-on-surface">Instagram</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Right: Demo Contact Form -->
+<div class="lg:col-span-7 bg-surface-container-lowest dark:bg-on-surface p-6 md:p-10 rounded-xl ambient-shadow border border-outline-variant/20 dark:border-outline/20">
+<form class="space-y-5" id="contact-form">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface dark:text-inverse-on-surface mb-2" for="contact-name">Name</label>
+<input class="w-full rounded-lg border border-outline-variant dark:border-outline bg-surface-container-lowest dark:bg-inverse-surface text-on-surface dark:text-inverse-on-surface px-4 py-3 font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-secondary-container" id="contact-name" placeholder="Your name" required="" type="text">
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface dark:text-inverse-on-surface mb-2" for="contact-email">Email</label>
+<input class="w-full rounded-lg border border-outline-variant dark:border-outline bg-surface-container-lowest dark:bg-inverse-surface text-on-surface dark:text-inverse-on-surface px-4 py-3 font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-secondary-container" id="contact-email" placeholder="you@company.com" required="" type="email">
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface dark:text-inverse-on-surface mb-2" for="contact-service">Service of interest</label>
+<select class="w-full rounded-lg border border-outline-variant dark:border-outline bg-surface-container-lowest dark:bg-inverse-surface text-on-surface dark:text-inverse-on-surface px-4 py-3 font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-secondary-container" id="contact-service" required="">
+<option value="">Select a service...</option>
+<option value="Customer Support">Customer Support</option>
+<option value="Administrative Assistance">Administrative Assistance</option>
+<option value="Data Entry">Data Entry</option>
+<option value="Online Research">Online Research</option>
+<option value="A combination of services">A combination of services</option>
+</select>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface dark:text-inverse-on-surface mb-2" for="contact-message">Message</label>
+<textarea class="w-full rounded-lg border border-outline-variant dark:border-outline bg-surface-container-lowest dark:bg-inverse-surface text-on-surface dark:text-inverse-on-surface px-4 py-3 font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-secondary-container" id="contact-message" placeholder="Tell me about the tasks you need help with..." required="" rows="4"></textarea>
+</div>
+<button class="w-full py-3.5 px-6 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-all duration-200 active:scale-95" type="submit">
+                Submit
+              </button>
+<div class="hidden p-4 rounded-lg bg-primary-fixed dark:bg-inverse-surface text-on-primary-fixed-variant dark:text-inverse-primary font-body-md text-body-md" id="contact-demo-message">
+                Thank you! This is a portfolio demo. No information has been sent or stored. Please contact me directly through my email address.
+              </div>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 9. FOOTER -->
+<footer class="w-full bg-surface-container dark:bg-inverse-surface transition-colors duration-200">
+<div class="max-w-[1200px] mx-auto px-4 md:px-8 py-10 flex flex-col gap-8">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+<div class="flex items-center gap-3">
+<img alt="Lend My Hand Digital logo" class="h-9 w-9 rounded-full object-cover shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDh5A0JJ7Pov1XcD3-nicp1OXMEhf69JOXTNYWoxj0y8PEK71q0m801aGgokXrGANIW06BkoP4ZFvX5Hje4x-EVTsLFtDKNDuE4XpWtiHf7XQhM7s08b1K07RSf4hIn7xiekIH7kdsa24CF4zRUtMlNCAlt5Op0bApprcGwHb7Fab2DpbpSYrr6ACQ6c2N0aTAOVksZ2rGh5YXIKzEFLDuU2uOQJe1h0_0LQuF738Xlb6X-YJzQDPYUA">
+<div>
+<p class="font-headline-sm text-headline-sm text-primary dark:text-inverse-primary">Lend My Hand Digital</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant">Here, we are "Client First".</p>
+</div>
+</div>
+<nav aria-label="Footer Navigation" class="flex flex-wrap gap-5">
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#home">Home</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#about">About</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#services">Services</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#experience">Experience</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#tools">Tools</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#contact">Contact</a>
+</nav>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 pt-6 border-t border-outline-variant/40 dark:border-outline/20">
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant">
+          © <span id="current-year">2026</span> Lend My Hand Digital. All rights reserved.
+        </p>
+<div class="flex flex-wrap items-center gap-5">
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="mailto:lendmyhand.va@gmail.com">lendmyhand.va@gmail.com</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="https://lendmyhandfrlnc.wordpress.com/" rel="noopener noreferrer" target="_blank">Website</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="https://www.facebook.com/lendmyhandfreelancingservices" rel="noopener noreferrer" target="_blank">Facebook</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="https://www.instagram.com/lmh.digital/" rel="noopener noreferrer" target="_blank">Instagram</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- Interactive Scripts -->
+<script>
+    // 1. Dynamic Current Year
+    document.getElementById("current-year").textContent = new Date().getFullYear();
+
+    // 2. Theme Toggle (Light -> Dark -> System)
+    const themeToggleBtn = document.getElementById("theme-toggle");
+    const themeIcon = document.getElementById("theme-icon");
+    const rootEl = document.documentElement;
+    const modes = ["system", "light", "dark"];
+    let currentModeIndex = 0;
+
+    function applyTheme(mode) {
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const isDark = mode === "dark" || (mode === "system" && prefersDark);
+      rootEl.classList.toggle("dark", isDark);
+
+      if (mode === "light") {
+        themeIcon.textContent = "light_mode";
+        themeToggleBtn.setAttribute("aria-label", "Theme mode: Light. Click to switch to Dark mode.");
+        themeToggleBtn.setAttribute("title", "Theme: Light");
+      } else if (mode === "dark") {
+        themeIcon.textContent = "dark_mode";
+        themeToggleBtn.setAttribute("aria-label", "Theme mode: Dark. Click to switch to System mode.");
+        themeToggleBtn.setAttribute("title", "Theme: Dark");
+      } else {
+        themeIcon.textContent = "desktop_windows";
+        themeToggleBtn.setAttribute("aria-label", "Theme mode: System. Click to switch to Light mode.");
+        themeToggleBtn.setAttribute("title", "Theme: System");
+      }
+    }
+
+    themeToggleBtn.addEventListener("click", () => {
+      currentModeIndex = (currentModeIndex + 1) % modes.length;
+      applyTheme(modes[currentModeIndex]);
+    });
+
+    window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => {
+      if (modes[currentModeIndex] === "system") {
+        applyTheme("system");
+      }
+    });
+
+    applyTheme("system");
+
+    // 3. Mobile Hamburger Menu
+    const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    const mobileMenuIcon = document.getElementById("mobile-menu-icon");
+
+    mobileMenuBtn.addEventListener("click", () => {
+      const isHidden = mobileMenu.classList.contains("hidden");
+      mobileMenu.classList.toggle("hidden", !isHidden);
+      mobileMenuBtn.setAttribute("aria-expanded", String(isHidden));
+      mobileMenuIcon.textContent = isHidden ? "close" : "menu";
+    });
+
+    document.querySelectorAll(".mobile-nav-link").forEach((link) => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+        mobileMenuBtn.setAttribute("aria-expanded", "false");
+        mobileMenuIcon.textContent = "menu";
+      });
+    });
+
+    // 4. Client-Fit Quiz
+    const quizData = [
+      {
+        question: "What type of support do you need most?",
+        options: [
+          "Customer Support",
+          "Administrative Assistance",
+          "Data Entry",
+          "Online Research",
+          "A combination of services"
+        ]
+      },
+      {
+        question: "What is your biggest current challenge?",
+        options: [
+          "Managing customer inquiries.",
+          "Keeping administrative tasks organized.",
+          "Handling data and information.",
+          "Finding and organizing useful information.",
+          "Managing several support tasks at once."
+        ]
+      },
+      {
+        question: "What kind of support are you looking for?",
+        options: [
+          "Occasional task support.",
+          "Ongoing assistance.",
+          "Not sure yet."
+        ]
+      }
+    ];
+
+    let quizStep = 0;
+    const quizAnswers = [null, null, null];
+
+    const stepLabel = document.getElementById("quiz-step-label");
+    const percentLabel = document.getElementById("quiz-percent-label");
+    const progressBar = document.getElementById("quiz-progress-bar");
+    const progressContainer = document.getElementById("quiz-progress-container");
+    const questionView = document.getElementById("quiz-question-view");
+    const resultView = document.getElementById("quiz-result-view");
+    const questionText = document.getElementById("quiz-question-text");
+    const optionsContainer = document.getElementById("quiz-options");
+    const quizError = document.getElementById("quiz-error");
+    const backBtn = document.getElementById("quiz-back-btn");
+    const nextBtn = document.getElementById("quiz-next-btn");
+    const restartBtn = document.getElementById("quiz-restart-btn");
+    const resultSummary = document.getElementById("quiz-result-summary");
+    const resultDetails = document.getElementById("quiz-result-details");
+
+    function renderQuizStep() {
+      const current = quizData[quizStep];
+      const percent = Math.round(((quizStep + 1) / quizData.length) * 100);
+      stepLabel.textContent = `Question ${quizStep + 1} of ${quizData.length}`;
+      percentLabel.textContent = `${percent}%`;
+      progressBar.style.width = `${percent}%`;
+      questionText.textContent = current.question;
+      quizError.classList.add("hidden");
+
+      optionsContainer.innerHTML = "";
+      current.options.forEach((option, idx) => {
+        const isSelected = quizAnswers[quizStep] === option;
+        const label = document.createElement("label");
+        label.className = `flex items-center gap-3 p-4 rounded-lg border cursor-pointer transition-all duration-200 ${
+          isSelected
+            ? "border-primary-container bg-primary-fixed/30 dark:border-inverse-primary dark:bg-on-surface"
+            : "border-outline-variant/50 dark:border-outline/30 hover:border-secondary-container"
+        }`;
+
+        const input = document.createElement("input");
+        input.type = "radio";
+        input.name = `quiz-q-${quizStep}`;
+        input.value = option;
+        input.checked = isSelected;
+        input.className = "text-primary-container focus:ring-secondary-container";
+        input.addEventListener("change", () => {
+          quizAnswers[quizStep] = option;
+          quizError.classList.add("hidden");
+          renderQuizStep();
+        });
+
+        const span = document.createElement("span");
+        span.className = "font-body-md text-body-md text-on-surface dark:text-inverse-on-surface";
+        span.textContent = option;
+
+        label.appendChild(input);
+        label.appendChild(span);
+        optionsContainer.appendChild(label);
+      });
+
+      backBtn.classList.toggle("hidden", quizStep === 0);
+      nextBtn.textContent = quizStep === quizData.length - 1 ? "See Result" : "Next";
+    }
+
+    nextBtn.addEventListener("click", () => {
+      if (!quizAnswers[quizStep]) {
+        quizError.classList.remove("hidden");
+        return;
+      }
+      if (quizStep < quizData.length - 1) {
+        quizStep++;
+        renderQuizStep();
+      } else {
+        questionView.classList.add("hidden");
+        progressContainer.classList.add("hidden");
+        resultView.classList.remove("hidden");
+        resultSummary.textContent = `Based on your responses, Lend My Hand Digital can support your business with ${quizAnswers[0]}—helping you address "${quizAnswers[1]}" through ${quizAnswers[2].toLowerCase()}`;
+        resultDetails.innerHTML = `
+          <p><strong>Primary Support:</strong> ${quizAnswers[0]}</p>
+          <p><strong>Current Challenge:</strong> ${quizAnswers[1]}</p>
+          <p><strong>Engagement Type:</strong> ${quizAnswers[2]}</p>
+        `;
+      }
+    });
+
+    backBtn.addEventListener("click", () => {
+      if (quizStep > 0) {
+        quizStep--;
+        renderQuizStep();
+      }
+    });
+
+    restartBtn.addEventListener("click", () => {
+      quizStep = 0;
+      quizAnswers.fill(null);
+      resultView.classList.add("hidden");
+      questionView.classList.remove("hidden");
+      progressContainer.classList.remove("hidden");
+      renderQuizStep();
+    });
+
+    renderQuizStep();
+
+    // 5. Demo Contact Form
+    const contactForm = document.getElementById("contact-form");
+    const contactDemoMsg = document.getElementById("contact-demo-message");
+
+    contactForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      contactDemoMsg.classList.remove("hidden");
+      contactForm.reset();
+    });
+  </script>
+
+
+</body></html>
